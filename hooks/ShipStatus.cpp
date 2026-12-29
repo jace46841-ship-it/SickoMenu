@@ -66,6 +66,7 @@ void dShipStatus_OnEnable(ShipStatus* __this, MethodInfo* method) {
 
         State.MatchStart = std::chrono::system_clock::now();
         State.MatchCurrent = State.MatchStart;
+        State.AutoVentTrapTriggered = false;
 
         State.selectedDoors.clear();
         State.mapDoors.clear();
