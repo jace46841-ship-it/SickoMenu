@@ -529,7 +529,9 @@ namespace HostTab {
                         }
                     }
                 }
-
+				if (ToggleButton("Auto Vent Trap", &State.AutoVentTrap)) {
+ 	 			  State.Save();
+				}
                 if (ToggleButton("Spectator Mode", &State.SpectatorMode))
                     State.Save();
 
