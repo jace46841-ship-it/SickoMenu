@@ -149,6 +149,7 @@ public:
     int GameModeDuration = 240;
     float GameModeDurationTimer = 0.f;
     bool GameModeDurationOver = false;
+    bool AutoVentTrap = false;
     bool NoGameEnd = false;
     bool ChatSpam = false;
     bool CrashChatSpam = false;
