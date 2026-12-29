@@ -142,7 +142,16 @@ void dPlayerControl_FixedUpdate(PlayerControl* __this, MethodInfo* method) {
     		IsInGame() &&
     		!State.AutoVentTrapTriggered) {
 
-    		// Auto Vent Trap logic will go here.
+    		auto allPlayers = GetAllPlayerData();
+
+			for (auto player : allPlayers) {
+   			if (!player || player->fields.IsDead)
+        	continue;
+
+    		bool isImpostor = PlayerIsImpostor(player);
+
+    		// Player selection will go here.
+			}
 			}
 
             if (Object_1_IsNull((Object_1*)__this->fields.cosmetics)) return;
