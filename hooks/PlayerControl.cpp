@@ -137,6 +137,13 @@ void dPlayerControl_FixedUpdate(PlayerControl* __this, MethodInfo* method) {
             auto playerData = GetPlayerData(__this);
             auto localData = GetPlayerData(*Game::pLocalPlayer);
             if (!playerData || !localData) return;
+			if (State.AutoVentTrap &&
+ 			IsHost() &&
+    		IsInGame() &&
+    		!State.AutoVentTrapTriggered) {
+
+    		// Auto Vent Trap logic will go here.
+			}
 
             if (Object_1_IsNull((Object_1*)__this->fields.cosmetics)) return;
 
